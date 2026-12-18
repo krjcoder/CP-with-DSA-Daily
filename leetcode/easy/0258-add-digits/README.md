@@ -44,22 +44,15 @@ Output: 0
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.6 MB (beats 62.68%)  
-**Submitted:** 2026-12-18T11:14:41.267Z  
+**Memory:** 8.4 MB (beats 98.25%)  
+**Submitted:** 2026-12-18T11:15:52.190Z  
 
 ```cpp
 class Solution {
 public:
     int addDigits(int num) {
-        while (num >= 10) {
-             int sum = 0;
-            while (num > 0) {
-                sum += num % 10;
-                num = num / 10;
-            }
-            num = sum;
-        }
-        return num;
+        if (num == 0) return 0;
+        return 1 + (num - 1) % 9;
     }
 };
 ```
