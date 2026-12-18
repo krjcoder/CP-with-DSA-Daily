@@ -74,22 +74,18 @@ In the third sample, Limak becomes larger than Bob after the first year. Their w
 **Language:** C++  
 **Runtime:** 46 ms  
 **Memory:** 0 KB  
-**Submitted:** 2026-12-18T11:38:20.129Z  
+**Submitted:** 2026-12-18T11:43:32.193Z  
 
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main(){
-    int a, b;
+    double a, b;
     cin >> a >>b;
 
-    int k = 0;
-    while(a <= b){
-        a = 3*a;
-        b = 2*b;
-        k++;
-    }
+    double val = log(b/a)/log(1.5);
+    long long k = static_cast<long long>(floor(val))+1;
     cout <<k;
 }
 
