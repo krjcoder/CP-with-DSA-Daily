@@ -11,7 +11,7 @@ int main() {
         
         if(x <100) cout << "Easy\n";
         else if(x < 200) cout << "Medium\n";
-        else if(x <= 300) cout << "Hard\n";
+        else cout << "Hard\n";
     }
 
 }
