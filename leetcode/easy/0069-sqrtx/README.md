@@ -42,8 +42,8 @@ Explanation: The square root of 8 is 2.82842..., and since we round it down to t
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.4 MB (beats 85.77%)  
-**Submitted:** 2026-12-19T12:52:56.743Z  
+**Memory:** 8.4 MB (beats 66.25%)  
+**Submitted:** 2026-12-19T12:58:03.220Z  
 
 ```cpp
 class Solution {
