@@ -65,7 +65,7 @@ Hard
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T11:24:37.161Z  
+**Submitted:** 2026-12-19T11:25:13.001Z  
 
 ```cpp
 #include <bits/stdc++.h>
@@ -81,7 +81,7 @@ int main() {
         
         if(x <100) cout << "Easy\n";
         else if(x < 200) cout << "Medium\n";
-        else if(x <= 300) cout << "Hard\n";
+        else cout << "Hard\n";
     }
 
 }
