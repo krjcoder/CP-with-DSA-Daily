@@ -49,31 +49,24 @@ You need to output 2.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 9 ms (beats 64.09%)  
-**Memory:** 44.5 MB (beats 95.08%)  
-**Submitted:** 2026-12-29T06:09:23.106Z  
+**Runtime:** 7 ms (beats 95.23%)  
+**Memory:** 44.9 MB (beats 32.05%)  
+**Submitted:** 2026-12-29T06:10:01.306Z  
 
 ```cpp
 class Solution {
 public:
     int findContentChildren(vector<int>& g, vector<int>& s) {
-        int n = g.size();
-        int m = s.size();
-
-        sort(g.begin(),g.end());
-        sort(s.begin(),s.end());
+        sort(g.begin(), g.end());
+        sort(s.begin(), s.end());
 
         int i = 0, j = 0;
-        while((i < n) && (j < m)){
-            if(s[j] >= g[i]){
+        while (i < g.size() && j < s.size()) {
+            if (s[j] >= g[i]) {
                 i++;
-                j++;
             }
-            else {
-                j++;
-            }
+            j++;
         }
-
         return i;
     }
 };
