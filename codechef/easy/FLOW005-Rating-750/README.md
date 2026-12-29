@@ -39,18 +39,15 @@ Output
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T06:27:28.939Z  
+**Submitted:** 2026-12-29T06:29:28.422Z  
 
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
     int T;
-    if (!(cin >> T)) return 0;
+    cin >> T;
 
     const int notes[] = {100, 50, 10, 5, 2, 1};
     while (T--) {
