@@ -2,26 +2,22 @@
 using namespace std;
 
 int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
     int T;
-    cin >> T;
+    if (!(cin >> T)) return 0;
 
+    const int notes[] = {100, 50, 10, 5, 2, 1};
     while (T--) {
-        int N;
+        long long N;
         cin >> N;
-
-        int notes = 0;
-        notes += N / 100;
-        N %= 100;
-        notes += N / 50;
-        N %= 50;
-        notes += N / 10;
-        N %= 10;
-        notes += N / 5;
-        N %= 5;
-        notes += N / 2;
-        N %= 2;
-        notes += N;
-
-        cout << notes << "\n";
+        long long count = 0;
+        for (int d : notes) {
+            count += N / d;
+            N %= d;
+        }
+        cout << count << '\n';
     }
+    return 0;
 }
