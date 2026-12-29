@@ -2,11 +2,8 @@
 using namespace std;
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
     int T;
-    if (!(cin >> T)) return 0;
+    cin >> T;
 
     const int notes[] = {100, 50, 10, 5, 2, 1};
     while (T--) {
